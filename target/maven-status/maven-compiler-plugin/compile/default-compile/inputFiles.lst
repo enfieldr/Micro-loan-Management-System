@@ -1,0 +1,16 @@
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/Main.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/controller/LoanController.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/controller/RepaymentController.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/controller/UserController.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/dao/CustomerDAO.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/dao/LoanDAO.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/dao/RepaymentDAO.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/model/Customer.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/model/Loan.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/model/Repayment.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/model/User.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/service/LoanService.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/service/RepaymentService.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/service/UserService.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/util/DBUtil.java
+/Users/mac/Documents/GitHub/mlms/src/main/java/com/mlms/util/ReportUtil.java
